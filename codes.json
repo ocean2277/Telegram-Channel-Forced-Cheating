@@ -1,0 +1,18 @@
+{
+  "codes": [
+    {
+      "password": "password1",
+      "used": true,
+      "user_id": 44444
+    },
+    {
+      "password": "password2",
+      "used": true,
+      "user_id": 242424
+    },
+    {
+      "password": "password3",
+      "used": false
+    }
+  ]
+}
